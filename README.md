@@ -1,16 +1,55 @@
-# React + Vite
+# The Leviathan
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A desktop snake game built with Electron and React, set in an eldritch cosmic horror aesthetic.
 
-Currently, two official plugins are available:
+## Concept
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+You are the Leviathan, an ancient incomprehensible entity consuming realms as you grow ever larger. Each realm devoured extends your form. Each wall and your own coils spell your end.
 
-## React Compiler
+## Features
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- **Three map sizes** — Small (20x20), Medium (30x30), Large (40x40)
+- **Full colour customisation** — map, grid, Leviathan body, head, and realms
+- **Eldritch aesthetic** — atmospheric menus, cosmic dread, Georgian typography
+- **Installable** — packaged as a Windows executable
 
-## Expanding the ESLint configuration
+## Tech Stack
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- [Electron](https://www.electronjs.org/) — desktop shell
+- [React](https://react.dev/) — UI framework
+- [Vite](https://vitejs.dev/) — build tool
+
+## Getting Started
+
+### Prerequisites
+
+- Node.js v18 or higher
+- npm
+
+### Install and run
+
+```bash
+git clone https://github.com/AdrianAdrovic-sudo/TheLeviathan.git
+cd TheLeviathan
+npm install
+npm run start
+```
+
+### Build installer
+
+```bash
+npm run package
+```
+
+The installer will be output to the `release` folder.
+
+## Controls
+
+| Key | Action |
+|-----|--------|
+| WASD or Arrow Keys | Move the Leviathan |
+| ESC | Pause / Resume |
+
+## License
+
+MIT
