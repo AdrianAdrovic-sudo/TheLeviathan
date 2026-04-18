@@ -1,0 +1,123 @@
+.menu-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+  gap: 2rem;
+  background: radial-gradient(ellipse at center, #0d0d1a 0%, #050508 100%);
+}
+
+.menu-title-block {
+  text-align: center;
+}
+
+.menu-title {
+  font-size: 3.5rem;
+  letter-spacing: 0.3em;
+  color: #9b30d0;
+  text-shadow: 0 0 20px #6a0dad, 0 0 40px #4a0080;
+  font-family: 'Georgia', serif;
+}
+
+.menu-subtitle {
+  font-size: 0.95rem;
+  letter-spacing: 0.2em;
+  color: #5a4a6a;
+  margin-top: 0.5rem;
+  font-style: italic;
+}
+
+.menu-buttons {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  align-items: center;
+}
+
+.menu-btn {
+  background: transparent;
+  border: 1px solid #6a0dad;
+  color: #c8b89a;
+  padding: 0.75rem 2.5rem;
+  font-size: 1rem;
+  font-family: 'Georgia', serif;
+  letter-spacing: 0.1em;
+  cursor: pointer;
+  transition: all 0.2s;
+  min-width: 260px;
+}
+
+.menu-btn:hover {
+  background: #6a0dad22;
+  border-color: #9b30d0;
+  color: #e8d8ba;
+  box-shadow: 0 0 12px #6a0dad55;
+}
+
+.menu-btn-exit {
+  border-color: #3a1a1a;
+  color: #6a4a4a;
+}
+
+.menu-btn-exit:hover {
+  background: #3a1a1a44;
+  border-color: #8a3030;
+  color: #c87070;
+  box-shadow: 0 0 12px #8a303055;
+}
+
+.size-selection {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1.5rem;
+}
+
+.size-label {
+  font-size: 1rem;
+  letter-spacing: 0.15em;
+  color: #8a7a9a;
+  font-style: italic;
+}
+
+.size-buttons {
+  display: flex;
+  gap: 1rem;
+}
+
+.size-btn {
+  background: transparent;
+  border: 1px solid #3a2a4a;
+  color: #c8b89a;
+  padding: 1rem 1.5rem;
+  cursor: pointer;
+  font-family: 'Georgia', serif;
+  transition: all 0.2s;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.4rem;
+  min-width: 150px;
+}
+
+.size-btn:hover {
+  border-color: #9b30d0;
+  background: #6a0dad22;
+  box-shadow: 0 0 12px #6a0dad44;
+}
+
+.size-name {
+  font-size: 1.1rem;
+  color: #9b30d0;
+}
+
+.size-desc {
+  font-size: 0.75rem;
+  color: #6a5a7a;
+  font-style: italic;
+}
+
+.back-btn {
+  margin-top: 0.5rem;
+}
